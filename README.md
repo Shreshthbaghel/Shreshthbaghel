@@ -42,7 +42,7 @@
 
 ## 🚀 Client Projects
 
-### 🔹 Aacharya Sports — Student Fitness Management System  
+### 🔹 Aacharya Sports — Student Fitness Data Management System  
 **Client:** Aacharya Sports, Bangalore  
 
 - **Tech:** React, Node.js, Express.js, PostgreSQL, Supabase, Render, Vercel  
